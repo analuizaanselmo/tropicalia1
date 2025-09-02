@@ -1,0 +1,185 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lemon&display=swap');
+
+:root {
+    --laranja-claro: #FF862A;
+    --laranja-escuro: #CB6D43;
+    --fundo-claro: #F9F6F3;
+    --cinza-leve: #F1EDEF;
+    --texto-escuro: #333;
+    --sombra-leve: 0 8px 24px rgba(0, 0, 0, 0.08);
+    --borda-suave: 12px;
+    --transicao: all 0.3s ease-in-out;
+}
+
+body {
+    font-size: 1rem;
+    font-family: 'Montserrat', sans-serif;
+    background-color: var(--fundo-claro);
+    color: var(--texto-escuro);
+    line-height: 1.6;
+}
+
+header {
+    background-color: #fff;
+    box-shadow: var(--sombra-leve);
+    padding: 1rem 0;
+}
+
+section {
+    padding: 4rem 2rem;
+}
+
+.nav-link {
+    color: var(--laranja-escuro);
+    font-weight: 600;
+    transition: var(--transicao);
+}
+
+.nav-link:hover {
+    color: var(--laranja-claro);
+    text-decoration: underline;
+}
+
+.inicio-fundo {
+    background-image: url('img/4965007.jpg');
+    background-size: cover;
+    background-position: center;
+    border-radius: var(--borda-suave);
+    width: 100%;
+    height: 606px;
+    padding: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+    overflow: hidden;
+}
+
+.img-inicio {
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 40rem;
+    height: auto;
+    opacity: 0.9;
+}
+
+.esquerda-conteudo {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.5rem;
+    z-index: 2;
+}
+
+.botao-inicio {
+    background: linear-gradient(135deg, var(--laranja-claro), var(--laranja-escuro));
+    color: white;
+    border-radius: 40px;
+    border: none;
+    width: 14em;
+    height: 3em;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    font-size: 1rem;
+    transition: var(--transicao);
+    box-shadow: var(--sombra-leve);
+}
+
+.botao-inicio:hover {
+    opacity: 0.9;
+    transform: translateY(-2px);
+}
+
+.display-4 {
+    text-shadow: -4px 4px rgba(255, 134, 42, 0.3);
+    font-weight: 800;
+    font-size: 3rem;
+}
+
+#tropicalia {
+    position: relative;
+    padding-top: 5rem;
+    margin: 3rem 0;
+    background: url('img/flor.png') top right no-repeat,
+                url('img/flor-esquerda.png') bottom left no-repeat;
+    background-size: 160px 160px;
+}
+
+#tropicalia .container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    z-index: 1;
+}
+
+h2 {
+    font-family: 'Lemon', serif;
+    font-size: 2.8em;
+    color: var(--laranja-claro);
+    margin-bottom: 1rem;
+}
+
+#galeria {
+    background-color: #FAF4F4;
+}
+
+.fundo-galeria {
+    background: url('img/flor-bottom-direita.png') bottom right no-repeat;
+    background-size: 160px 160px;
+}
+
+#contato {
+    background-image: url('img/4965007.jpg');
+    background-size: cover;
+    background-position: center;
+    padding: 4rem 2rem;
+}
+
+.formulario {
+    background-color: white;
+    padding: 2.5rem;
+    border-radius: var(--borda-suave);
+    box-shadow: var(--sombra-leve);
+    font-weight: 500;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.formulario input,
+.formulario textarea {
+    background-color: var(--cinza-leve);
+    border: none;
+    border-radius: 8px;
+    padding: 0.75rem 1rem;
+    margin-bottom: 1rem;
+    width: 100%;
+    transition: var(--transicao);
+}
+
+.formulario input:focus,
+.formulario textarea:focus {
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(255, 134, 42, 0.2);
+}
+
+.formulario button {
+    background-color: var(--laranja-escuro);
+    color: white;
+    border: none;
+    padding: 0.75rem 2rem;
+    font-weight: bold;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: var(--transicao);
+}
+
+.formulario button:hover {
+    background-color: var(--laranja-claro);
+    transform: scale(1.02);
+}
